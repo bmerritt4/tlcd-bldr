@@ -1397,7 +1397,7 @@ document.addEventListener('DOMContentLoaded', function() {
   sendBtn.addEventListener('click', send);
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
   input.addEventListener('input', function() { this.style.height = 'auto'; this.style.height = Math.min(this.scrollHeight, 90) + 'px'; });
-  setTimeout(() => { unreadDot.classList.add('visible'); setTimeout(openChat, 300); }, 1200);
+  setTimeout(() => { unreadDot.classList.add('visible'); setTimeout(openChat, 300); }, 7000);
 })();
 </script>
 
