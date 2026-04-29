@@ -34,9 +34,19 @@ nav {
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 100;
-  background: rgba(253,250,247,0.92);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  background: linear-gradient(
+    135deg,
+    #c9a84c 0%,
+    #e8c96a 18%,
+    #f5dfa0 32%,
+    #d4a84a 45%,
+    #f0d078 58%,
+    #e2c060 72%,
+    #b8903a 85%,
+    #d4aa55 100%
+  );
+  border-bottom: 1px solid rgba(180,140,40,0.4);
+  box-shadow: 0 2px 20px rgba(160,120,30,0.25);
   padding: 0 48px;
   height: 72px;
   display: flex;
@@ -51,10 +61,11 @@ nav {
 .nav-logo-text {
   font-family: 'Great Vibes', cursive;
   font-size: 28px;
-  color: var(--charcoal);
+  color: #3a2a08;
   letter-spacing: 0.5px;
   line-height: 1;
   text-decoration: none;
+  text-shadow: 0 1px 2px rgba(255,240,180,0.5);
 }
 
 .nav-links {
@@ -67,23 +78,24 @@ nav {
   text-decoration: none;
   font-size: 13px;
   font-weight: 500;
-  color: var(--muted);
+  color: rgba(50,35,5,0.75);
   letter-spacing: 0.5px;
   transition: color 0.2s;
 }
-.nav-links a:hover { color: var(--charcoal); }
+.nav-links a:hover { color: #2a1a02; }
 
 .nav-cta {
-  background: var(--charcoal);
-  color: #fff !important;
+  background: #2c1f04;
+  color: #f5d97a !important;
   padding: 10px 22px;
   border-radius: 2px;
   font-size: 12px !important;
   letter-spacing: 1.5px !important;
   text-transform: uppercase;
   transition: background 0.2s !important;
+  box-shadow: inset 0 1px 0 rgba(255,230,120,0.15);
 }
-.nav-cta:hover { background: var(--gold) !important; color: #fff !important; }
+.nav-cta:hover { background: #1a1002 !important; color: #f5d97a !important; }
 
 /* ── HERO ── */
 .hero {
